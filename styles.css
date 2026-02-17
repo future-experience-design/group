@@ -427,8 +427,8 @@ a {
   }
 }
 
-@media (max-width: 680px) {
-  .people-grid {
-    grid-template-columns: 1fr;
+@media (max-width: 640px) {
+  .page-content {
+    margin-top: clamp(16px, 4vw, 40px);
   }
 }
